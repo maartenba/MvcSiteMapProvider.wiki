@@ -16,7 +16,7 @@ Upgrading from v3 to v4 consists of installing the correct packages for your ASP
 
 The ```MvcSiteMapProvider.Web``` update will add views and all required runtime dependencies to your project. This package is a dependency of each of the above options and generally will not need to be installed explicitly.
 
-> **Note:** The MvcSiteMapProvider.Web package contains some logic to attempt to detect the type of template files to install. If you have both .aspx and .cshtml extensions in your project, it will default to .aspx templates. This may not always be the right decision. If you find that you have the wrong templates installed in your `Views/Shared/DisplayTemplates` folder, you can safely delete them and install the razor templates from the [DisplayTemplates folder in MvcSiteMapProvider] (https://github.com/maartenba/MvcSiteMapProvider/tree/master/src/MvcSiteMapProvider/MvcSiteMapProvider/Web/Html/DisplayTemplates).
+> **Note:** The MvcSiteMapProvider.Web package contains some logic to attempt to detect the type of template files to install. If you have both .aspx and .cshtml extensions in your project, it will default to .aspx templates. This may not always be the right decision. If you find that you have the wrong templates installed in your `Views/Shared/DisplayTemplates` folder, you can safely delete them and install the razor templates from the [DisplayTemplates folder in MvcSiteMapProvider](https://github.com/maartenba/MvcSiteMapProvider/tree/master/src/MvcSiteMapProvider/MvcSiteMapProvider/Web/Html/DisplayTemplates).
 
 In .NET versions prior to .NET 4.0, one line of code should be added to the ```Application_Start()``` event of ```Global.asax```:
 
@@ -95,7 +95,7 @@ If you have references in your code to Microsoft's `SiteMap` static methods, you
 
 In general, any reference to `System.Web.SiteMap.Provider` will need to be updated to `MvcSiteMapProvider.SiteMaps.Current`.
 
-If you are using named providers and therefore have more than one sitemap in your project, you will need to use an external DI container and follow the directions to use [more than one sitemap in a single application] (https://github.com/maartenba/MvcSiteMapProvider/wiki/Multiple-Sitemaps-in-One-Application).
+If you are using named providers and therefore have more than one sitemap in your project, you will need to use an external DI container and follow the directions to use [more than one sitemap in a single application](https://github.com/maartenba/MvcSiteMapProvider/wiki/Multiple-Sitemaps-in-One-Application).
 
 ### Updating Sitemaps End Point (/sitemap.xml) Code
 

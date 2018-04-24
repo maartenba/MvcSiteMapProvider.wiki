@@ -1,6 +1,6 @@
-As of version 4.3.0, you can set the order that the nodes will appear in the @Html.MvcSiteMap().Menu() and @Html.MvcSiteMap().SiteMap() HTML helpers. This can be done by setting the Order property or attribute of the node to an integer value. The lowest value will appear first below its parent node in the HTML helper, and the highest value will appear last. That is, the order is only relative to the other nodes that have the same parent node (the sibling nodes). If no order is specified on a node, the default is 0.
+As of version 4.3.0, you can set the order that the nodes will appear in the `@Html.MvcSiteMap().Menu()` and `@Html.MvcSiteMap().SiteMap()` HTML helpers. This can be done by setting the `Order` property or attribute of the node to an integer value. The lowest value will appear first below its parent node in the HTML helper, and the highest value will appear last. That is, the order is only relative to the other nodes that have the same parent node (the sibling nodes). If no order is specified on a node, the default is 0.
 
-Node ordering can come in handy when you have nodes on a certain level that are configured from different sources. In this example, we demonstrate how you can add some nodes via XML, some via MvcSiteMapNodeAttribute, and some via a dynamic node provider and order them appropriately.
+Node ordering can come in handy when you have nodes on a certain level that are configured from different sources. In this example, we demonstrate how you can add some nodes via XML, some via `MvcSiteMapNodeAttribute`, and some via a dynamic node provider and order them appropriately.
 
 ```xml
 <mvcSiteMapNode title="Home" controller="Home" action="Index" key="Home">
@@ -114,7 +114,7 @@ public class HomeController : Controller
 }
 ```
 
-If you were to put the above configuration into a project and add a @Html.MvcSiteMap().SiteMap() HTML helper to your /Views/Shared/_Layout.cshtml view, you would see the nodes listed in order.
+If you were to put the above configuration into a project and add a `@Html.MvcSiteMap().SiteMap()` HTML helper to your `/Views/Shared/_Layout.cshtml` view, you would see the nodes listed in order.
 
 <ul>
     <li>Home
@@ -132,4 +132,4 @@ If you were to put the above configuration into a project and add a @Html.MvcSit
     </li>
 </ul>
 
-> **Note:** In versions prior to 4.3.0, the Order property existed on the MvcSiteMapNodeAttribute but its purpose was to ensure that processing of the nodes occurred in the correct order so the parent node was added to the SiteMap before the child node. This was sometimes necessary to make the ParentKey match. Although this property has been re-purposed in 4.3.0, it is safe to upgrade an older configuration without affecting the node order even though the Order property setting may no longer be strictly required.
+> **Note:** In versions prior to 4.3.0, the `Order` property existed on the `MvcSiteMapNodeAttribute` but its purpose was to ensure that processing of the nodes occurred in the correct order so the parent node was added to the `SiteMap` before the child node. This was sometimes necessary to make the `ParentKey` match. Although this property has been re-purposed in 4.3.0, it is safe to upgrade an older configuration without affecting the node order even though the `Order` property setting may no longer be strictly required.

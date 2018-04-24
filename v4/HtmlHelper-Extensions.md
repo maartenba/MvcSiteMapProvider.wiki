@@ -5,8 +5,8 @@ The MvcSiteMapProvider provides different HtmlHelper extension methods which you
 * **Html.MvcSiteMap().SiteMap()** - Can be used to generate a list of all pages in your sitemap
 * **Html.MvcSiteMap().SiteMapPath()** - Can be used to generate a so-called "breadcrumb trail"
 * **Html.MvcSiteMap().SiteMapTitle()** - Can be used to render the current SiteMap node's title
-* **Html.MvcSiteMap().CanonicalTag()** - Can be used to render the current SiteMap node's [canonical tag] (http://www.mattcutts.com/blog/canonical-link-tag/) for SEO purposes
-* **Html.MvcSiteMap().MetaRobotsTag()** - Can be used to render the current SiteMap node's [meta robots tag] (https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag) for SEO purposes
+* **Html.MvcSiteMap().CanonicalTag()** - Can be used to render the current SiteMap node's [canonical tag](http://www.mattcutts.com/blog/canonical-link-tag/) for SEO purposes
+* **Html.MvcSiteMap().MetaRobotsTag()** - Can be used to render the current SiteMap node's [meta robots tag](https://developers.google.com/webmasters/control-crawl-index/docs/robots_meta_tag) for SEO purposes
 
 Note that these should be registered in the appropriate Web.config for your view engine (if you install via Nuget, this will be done automatically).
 

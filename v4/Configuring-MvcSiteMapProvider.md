@@ -207,13 +207,13 @@ The purpose of the internal DI container is to make MvcSiteMapProvider "just wor
 
 The entire configuration for DI (no matter how complex or scary it looks) is primarily just to do these 2 things.
 
-We have provided Nuget packages to wire up a starting point configuration for [Autofac] (http://autofac.org/), [Ninject] (http://www.ninject.org/), [SimpleInjector] (http://simpleinjector.codeplex.com/), [StructureMap] (http://docs.structuremap.net/), [Unity] (http://unity.codeplex.com/), or [Castle Windsor] (http://docs.castleproject.org/Default.aspx?Page=MainPage&NS=Windsor&AspxAutoDetectCookieSupport=1). Once you have picked a DI container to use, the easiest way to get started is to install the Nuget package for the MVC version and DI container you use.
+We have provided Nuget packages to wire up a starting point configuration for [Autofac](http://autofac.org/), [Ninject](http://www.ninject.org/), [SimpleInjector](http://simpleinjector.codeplex.com/), [StructureMap](http://docs.structuremap.net/), [Unity](http://unity.codeplex.com/), or [Castle Windsor](http://docs.castleproject.org/Default.aspx?Page=MainPage&NS=Windsor&AspxAutoDetectCookieSupport=1). Once you have picked a DI container to use, the easiest way to get started is to install the Nuget package for the MVC version and DI container you use.
 
 #### Code as Configuration
 
-The recommended approach for DI configuration is to use code. This may seem to go against the grain for making an application flexible at first glance, as it requires a compile of the application to make changes. In the early days of DI, XML configuration was all the rage, but it turned out to be very cumbersome to maintain and difficult to debug. Also, it is still possible to put settings in web.config and use your Code as Configuration to read those settings. So it is only recommended to use XML if you know you will need to reconfigure something major and recompiling is not acceptable. We will not be providing any assistance here for configuring DI in XML, though.
+The recommended approach for DI configuration is to use code. This may seem to go against the grain for making an application flexible at first glance, as it requires a compile of the application to make changes. In the early days of DI, XML configuration was all the rage, but it turned out to be very cumbersome to maintain and difficult to debug. Also, it is still possible to put settings in `web.config` and use your Code as Configuration to read those settings. So it is only recommended to use XML if you know you will need to reconfigure something major and recompiling is not acceptable. We will not be providing any assistance here for configuring DI in XML, though.
 
-The only exception to the Code as Configuration rule is one appSettings value in web.config, which must be set to true in order to use an external DI container:
+The only exception to the Code as Configuration rule is one `appSettings` value in `web.config`, which must be set to true in order to use an external DI container:
 
 ```xml
 <appSettings>
@@ -225,7 +225,7 @@ The only exception to the Code as Configuration rule is one appSettings value in
 
 #### Composition Root
 
-Our Nuget packages follow the [Composition Root pattern] (http://blog.ploeh.dk/2011/07/28/CompositionRoot/). A composition root is a (preferably unique) place in the application where the rest of the pieces are composed together. This puts the top layer of the application in control of all dependencies, which are "pushed down" into the other layers through the use of DI and constructor injection.
+Our Nuget packages follow the [Composition Root pattern](http://blog.ploeh.dk/2011/07/28/CompositionRoot/). A composition root is a (preferably unique) place in the application where the rest of the pieces are composed together. This puts the top layer of the application in control of all dependencies, which are "pushed down" into the other layers through the use of DI and constructor injection.
 
 In MvcSiteMapProvider, we have 2 basic types of dependencies - services (which implement an interface or abstract class), and settings (which are primarily primitive types, strings, or arrays of primitive types or strings). The DI container needs to be configured to supply both of these types of dependencies. Usually, primitive types require custom parameter directives in order to inject them because the container requires additional info to match on than just the data type.
 
@@ -545,4 +545,4 @@ In addition, note that we abstracted all of the pieces of the process into inter
 
 Once you get past the configuration syntax of DI, you can see that there are literally an infinite number of ways that MvcSiteMapProvider can be configured when using DI.
 
-To get up to speed on DI, I highly recommend the book [Dependency Injection in .NET] (http://www.amazon.com/Dependency-Injection-NET-Mark-Seemann/dp/1935182501) by Mark Seemann, as the approach we followed to DI is precisely what he is preaching. Not only is it a good DI book, but it also has some really good advice about how to refactor code, which makes it invaluable.
+To get up to speed on DI, I highly recommend the book [Dependency Injection in .NET](http://www.amazon.com/Dependency-Injection-NET-Mark-Seemann/dp/1935182501) by Mark Seemann, as the approach we followed to DI is precisely what he is preaching. Not only is it a good DI book, but it also has some really good advice about how to refactor code, which makes it invaluable.

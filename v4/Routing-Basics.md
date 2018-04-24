@@ -1,4 +1,4 @@
-> Note: This page assumes you have prior knowledge of how to configure routing for use with MVC. If not, you can read up on routing in [Understanding Routing in ASP.NET MVC] (http://www.dotnetcurry.com/ShowArticle.aspx?ID=814) or on [MSDN] (http://msdn.microsoft.com/en-us/library/cc668201%28v=vs.100%29.aspx).
+> Note: This page assumes you have prior knowledge of how to configure routing for use with MVC. If not, you can read up on routing in [Understanding Routing in ASP.NET MVC](http://www.dotnetcurry.com/ShowArticle.aspx?ID=814) or on [MSDN](http://msdn.microsoft.com/en-us/library/cc668201%28v=vs.100%29.aspx).
 
 MvcSiteMapProvider typically uses the ASP.NET routing framework as the way to determine when there is a matching sitemap node (it can also use URL or key to find a match). This node matching is what determines which node is the "current" node, so understanding how it works is very useful for troubleshooting problems with the configuration.
 
@@ -34,7 +34,7 @@ Here is what the XML configuration would typically look like:
 
 The default behavior automatically inherits the controller (Product in this case) from its parent. Also, the _id_ parameter is ignored by default so you will have to programmatically add the parameter or use a preservedRouteParameters attribute for it to be considered as part of the node match.
 
-> **Note:** PreservedRouteParameters are generally only useful for making the SiteMapPath (breadcrumb trail) HTML helper work alongside navigation that is based on a list or table of database records. However, if you want the items to appear in the Menu or SiteMap HTML helpers or appear in the ```/sitemaps.xml``` endpoint (the sitemaps XML for search engines), you should use a dynamic node provider to add a node for every record as shown in [Programmatically Adding the Route Parameter] (https://github.com/maartenba/MvcSiteMapProvider/wiki/_preview#programmatically-adding-the-route-parameter).
+> **Note:** PreservedRouteParameters are generally only useful for making the SiteMapPath (breadcrumb trail) HTML helper work alongside navigation that is based on a list or table of database records. However, if you want the items to appear in the Menu or SiteMap HTML helpers or appear in the ```/sitemaps.xml``` endpoint (the sitemaps XML for search engines), you should use a dynamic node provider to add a node for every record as shown in [Programmatically Adding the Route Parameter](https://github.com/maartenba/MvcSiteMapProvider/wiki/_preview#programmatically-adding-the-route-parameter).
 
 ### preservedRouteParameters Attribute
 

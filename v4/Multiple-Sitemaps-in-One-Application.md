@@ -72,7 +72,7 @@ Next, to meet our requirements, we need to create 2 sitemaps using different log
 
 To set this up, we just need to do some DI configuration. Most DI containers have some way to inject a specific instance of a class using a key, name, variable reference, or submodule-based setup. I am using StructureMap in this example, because it has nice neat variables that can be passed around which also enables compile-time checking, but you could just as well use named instances in most any DI container.
 
-First of all, we need to create 2 separate XML files. We won't be getting into that here, but if you need to see how that is done, see [Defining Sitemap Nodes in XML] (https://github.com/maartenba/MvcSiteMapProvider/wiki/Defining-Sitemap-Nodes-in-XML). 
+First of all, we need to create 2 separate XML files. We won't be getting into that here, but if you need to see how that is done, see [Defining Sitemap Nodes in XML](https://github.com/maartenba/MvcSiteMapProvider/wiki/Defining-Sitemap-Nodes-in-XML). 
 
 #### Caching
 

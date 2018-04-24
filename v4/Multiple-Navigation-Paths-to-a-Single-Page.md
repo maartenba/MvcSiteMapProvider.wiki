@@ -18,7 +18,7 @@ If you are familiar with routing in .NET, you probably already have an idea how 
 
 ### But wait! That is bad for SEO! Isn't it?
 
-Yes and no. It is bad if you only put the content on different URLs and do nothing else. However, we have provided the framework to easily take advantage of the [canonical tag] (http://www.mattcutts.com/blog/canonical-link-tag/), which is how you can tell search engines you meant to put the same content on multiple URLs. Here is what the XML configuration would look like for the first example above, but keep in mind that you can also set these settings from any of the other methods of building site map nodes.
+Yes and no. It is bad if you only put the content on different URLs and do nothing else. However, we have provided the framework to easily take advantage of the [canonical tag](http://www.mattcutts.com/blog/canonical-link-tag/), which is how you can tell search engines you meant to put the same content on multiple URLs. Here is what the XML configuration would look like for the first example above, but keep in mind that you can also set these settings from any of the other methods of building site map nodes.
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?> 
@@ -47,4 +47,4 @@ Then you just need to add the canonical helper to your layout page between the `
 </head>
 ```
 <br/>
-The correct canonical tag will then be generated automatically. In addition, the XmlSiteMapController (sitemap.xml page) will automatically exclude the "extra" URLs so the information that the search engines receive is consistently recommending the canonical (authoritive) URL for the index.
+The correct canonical tag will then be generated automatically. In addition, the `XmlSiteMapController` (`sitemap.xml` page) will automatically exclude the "extra" URLs so the information that the search engines receive is consistently recommending the canonical (authoritive) URL for the index.
